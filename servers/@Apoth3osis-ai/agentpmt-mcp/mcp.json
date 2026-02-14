@@ -1,0 +1,17 @@
+{
+  "id": "@Apoth3osis-ai/agentpmt-mcp",
+  "name": "AgentPMT",
+  "title": "AgentPMT",
+  "description": "AgentPMT is the universal MCP marketplace that gives AI agents instant access to a growing library of tools, workflows, and automations. Rather than coding individual integrations, your agents discover and execute capabilities on demand through a single MCP connection -- from SaaS platform access and API orchestration to complete business process automation. Agents use credit allocations to purchase and execute tools and workflows on demand, and can even make purchases via x402 stablecoin if authorized.",
+  "tags": ["marketplace", "aggregator", "ai-agents", "automation", "workflows", "tools", "mcp", "payments", "web3"],
+  "creator": "Apoth3osis-ai",
+  "publishDate": "2026-02-14T00:00:00Z",
+  "rating": 5,
+  "sources": {
+    "github": "https://github.com/Apoth3osis-ai/agentpmt-mcp-public"
+  },
+  "homepage": "https://agentpmt.com",
+  "type": "sse",
+  "endpoint": "https://api.agentpmt.com/mcp",
+  "defVersion": "1"
+}
